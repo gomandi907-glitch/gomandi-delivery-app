@@ -155,6 +155,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "476945286618-hdljo1l0t7n2ti7koh23l0pk5fce5g76.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gomandi.delivery",
+            "certificate_hash": "33e77631192c50ee1ab09630e9b343ba36010ac1"
+          }
+        },
+        {
           "client_id": "476945286618-bqoe5op9jsf85aebrpkh5b4d9h0teckq.apps.googleusercontent.com",
           "client_type": 3
         }
